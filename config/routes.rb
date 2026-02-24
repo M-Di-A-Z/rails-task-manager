@@ -8,9 +8,10 @@ Rails.application.routes.draw do
   get "tasks/new", to: "tasks#new"
   post "tasks", to: "tasks#create"
   get "tasks/:id", to: "tasks#show", as: :task
-  get "tasks/:id/edit", to: "tasks#edit"
+  get "tasks/:id/edit", to: "tasks#edit", as: :task_edit
   patch "tasks/:id", to: "tasks#update"
-  
+  delete "task/:id", to:"tasks#destroy", as: :task_delete
+
 
 
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
