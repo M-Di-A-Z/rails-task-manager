@@ -1,0 +1,10 @@
+<h1> Index My tasks</h1>
+
+<ul>
+  <% @tasks.each do |task| %>
+    <li><%= link_to task.title, task_path(task) %></li>
+
+  <% end %>
+</ul>
+<h2>Create a new task</h2>
+<%= link_to "new task", tasks_new_path %>
